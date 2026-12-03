@@ -34,7 +34,11 @@
     "ignore-walk": "^9.0.1",
     "npm-packlist": "^11.3.2",
     "@npmcli/package-json": "^8.0.1",
-    "@npmcli/run-script": "^11.0.1"
+    "@npmcli/run-script": "^11.0.1",
+    "tar": "8.0.5",
+    "ws": "^8.22.3",
+    "cross-spawn": "^8.0.0",
+    "engine.io": "^6.6.12"
   },
   "dependencies": {
     "@angular/animations": "^21.2.25",
